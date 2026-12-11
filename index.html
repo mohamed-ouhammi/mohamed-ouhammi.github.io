@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Mohamed-taha OUHAMMI EL ASMAI</title>
+<meta name="description" content="Portfolio de Mohamed-taha OUHAMMI EL ASMAI, étudiant en BUT GEA parcours GC2F à l’IUT de Tarbes : parcours, compétences, activités et CV.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232a5a96'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EMO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+html { scroll-padding-top: 64px; }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+/* Layout : bandeau d'accueil bleu clair + colonne de lecture unique, rubriques ancrées dans une barre de navigation collante */
+:root {
+  --bg: #ffffff; --soft: #f3f7fc; --surface: #ffffff; --ink: #1c2633; --muted: #586374; --line: #e1e8f0;
+  --accent: #2a5a96; --accent-soft: #e8f0fa; --band: #eef4fb; --band-ink: #1c2633; --band-muted: #586374; --band-accent: #2a5a96;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: 920px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+
+/* Navigation */
+nav.top { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+nav.top .wrap { display: flex; gap: 4px 20px; align-items: center; overflow-x: auto; padding-block: 10px; scrollbar-width: none; }
+nav.top a { color: var(--band-muted); text-decoration: none; font-size: 14px; font-weight: 500; white-space: nowrap; padding: 4px 0; border-bottom: 2px solid transparent; }
+nav.top a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+nav.top .mark { white-space: nowrap; color: var(--band-ink); font-family: var(--serif); font-weight: 600; font-size: 15px; margin-right: 8px; }
+.dd-btn { background: none; border: 0; border-bottom: 2px solid transparent; color: var(--band-muted); font-family: var(--sans); font-weight: 500; font-size: 14px; line-height: 1.6; white-space: nowrap; padding: 4px 0; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
+.dd-btn:hover, .dd-btn[aria-expanded="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.dd-btn .chev { font-size: 10px; transition: transform .15s; }
+.dd-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.dd-panel { position: absolute; top: 100%; left: 0; min-width: 260px; max-width: calc(100vw - 24px); background: #ffffff; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 6px 6px; padding: 6px 0; box-shadow: 0 12px 28px rgba(28,38,51,.12); }
+.dd-panel[hidden] { display: none; }
+nav.top .dd-panel a { display: block; padding: 9px 18px; border: 0; white-space: normal; color: var(--band-ink); font-size: 14px; line-height: 1.35; }
+nav.top .dd-panel a:hover { background: var(--accent-soft); color: var(--accent); }
+nav.top .dd-panel a.all { color: var(--band-muted); font-size: 13px; border-top: 1px solid var(--line); margin-top: 4px; }
+.comp { scroll-margin-top: 64px; }
+
+/* Accueil */
+header.hero { background: linear-gradient(180deg, var(--band) 0%, #ffffff 100%); color: var(--band-ink); border-bottom: 1px solid var(--line); }
+header.hero .wrap { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: center; padding-block: 48px 52px; }
+header.hero img { width: 200px; height: 250px; object-fit: cover; object-position: 50% 30%; border-radius: 6px; display: block; max-width: 100%; box-shadow: 0 10px 30px rgba(28,38,51,.14); }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-accent); font-weight: 600; margin: 0 0 10px; }
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(34px, 6vw, 52px); line-height: 1.02; margin: 0; text-wrap: balance; }
+h1 span { display: block; color: var(--band-accent); font-weight: 600; }
+.lead { font-size: 18px; color: var(--band-ink); margin: 18px 0 0; max-width: 34em; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 22px 0 0; padding: 0; list-style: none; font-size: 14px; color: var(--band-muted); }
+.facts b { color: var(--band-ink); font-weight: 500; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.btn { font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; border-radius: 3px; padding: 10px 18px; text-decoration: none; display: inline-block; }
+.btn-main { background: var(--accent); color: #ffffff; border: 1px solid var(--accent); }
+.btn-main:hover { background: #224b7f; }
+.btn-ghost { background: #ffffff; color: var(--ink); border: 1px solid var(--line); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+.status { font-size: 13px; color: var(--band-muted); margin: 10px 0 0; min-height: 1.2em; }
+
+/* Rubriques */
+main section { padding-block: 56px 8px; scroll-margin-top: 64px; }
+main section + section { border-top: 1px solid var(--line); margin-top: 40px; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.15; margin: 0 0 6px; text-wrap: balance; }
+.kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 8px; }
+.intro { color: var(--muted); margin: 0 0 26px; max-width: 40em; }
+.prose p { max-width: 40em; margin: 0 0 16px; }
+h3 { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.25; margin: 0; text-wrap: balance; }
+strong { font-weight: 600; }
+
+/* Frise du parcours */
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+.timeline li { position: relative; padding: 0 0 26px 26px; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+.timeline .when { font-size: 13px; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.timeline h3 { font-size: 19px; margin: 2px 0 6px; }
+.timeline p { margin: 0; max-width: 40em; }
+.timeline .where { color: var(--muted); font-style: italic; }
+
+/* Compétences */
+.comp { background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 26px 28px; margin-bottom: 22px; }
+.comp-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; margin-bottom: 18px; }
+.tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 3px 9px; border-radius: 2px; white-space: nowrap; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.grid3 h4 { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+.grid3 p { margin: 0; font-size: 15px; }
+.trace { margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--line); font-size: 15px; }
+.trace b { color: var(--accent); font-weight: 600; }
+
+/* Activités */
+.acts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 36px; }
+.acts article h3 { font-size: 19px; margin-bottom: 4px; }
+.acts .meta { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+.acts p { margin: 0 0 10px; font-size: 15px; }
+.acts article:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.acts .lesson { font-size: 15px; border-left: 2px solid var(--accent); padding-left: 12px; color: var(--ink); }
+
+/* Soft skills */
+.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.skill { padding: 18px 18px 18px 0; border-bottom: 1px solid var(--line); }
+.skill h3 { font-size: 18px; margin-bottom: 4px; }
+.skill p { margin: 0; font-size: 15px; color: var(--muted); }
+.grow { margin-top: 28px; background: var(--soft); border: 1px solid var(--line); border-radius: 4px; padding: 22px 26px; }
+.grow h3 { font-size: 19px; margin-bottom: 8px; }
+.grow ul { margin: 0; padding-left: 20px; }
+.grow li { margin-bottom: 6px; }
+
+/* CV et contact */
+.contact { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.contact dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 8px 18px; }
+.contact dt { color: var(--muted); font-size: 14px; }
+.contact dd { margin: 0; overflow-wrap: anywhere; }
+.cvbox { background: var(--accent-soft); color: var(--ink); border: 1px solid var(--line); border-radius: 4px; padding: 24px 26px; }
+.cvbox p { margin: 0 0 14px; color: var(--band-muted); font-size: 15px; }
+.cvbox .status { color: var(--band-muted); }
+footer { padding-block: 48px 40px; color: var(--muted); font-size: 13px; }
+
+.print-only { display: none; }
+
+@media (max-width: 720px) {
+  nav.top .mark { display: none; }
+  header.hero .wrap { grid-template-columns: 1fr; gap: 24px; padding-block: 32px 40px; }
+  header.hero img { width: 150px; height: 188px; }
+  .grid3, .acts, .skills, .contact { grid-template-columns: minmax(0, 1fr); }
+  .skill { padding-right: 0; }
+  .comp { padding: 20px; }
+  h2 { font-size: 26px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+@media print {
+  @page { size: A4; margin: 14mm 14mm 16mm; }
+  :root { --bg: #fff; --surface: #fff; }
+  body { font-size: 10.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  nav.top, .actions, .status, .no-print { display: none !important; }
+  .print-only { display: block; }
+  header.hero .wrap { padding-block: 22px 24px; grid-template-columns: 130px 1fr; gap: 26px; }
+  header.hero img { width: 130px; height: 162px; }
+  main section { padding-block: 22px 0; }
+  .comp, .grow, article, .skill, .timeline li { break-inside: avoid; }
+  h2, h3, .kicker { break-after: avoid; }
+  .comp { padding: 18px 20px; margin-bottom: 14px; }
+  .intro { margin-bottom: 14px; }
+  .grid3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .acts, .contact { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .skills { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .wrap { max-width: none; }
+}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Rubriques">
+  <div class="wrap">
+    <span class="mark">M.-T. Ouhammi El Asmai</span>
+    <a href="#accueil">Accueil</a>
+    <a href="#bio">Récit de vie</a>
+    <a href="#parcours">Parcours</a>
+    <button type="button" class="dd-btn" id="dd-btn" aria-expanded="false" aria-controls="dd-comp">Compétences <span class="chev" aria-hidden="true">▾</span></button>
+    <a href="#activites">Activités</a>
+    <a href="#soft-skills">Soft skills</a>
+    <a href="#cv">CV et contact</a>
+  </div>
+  <div class="dd-panel" id="dd-comp" hidden>
+    <a href="#comp-1">Produire l’information comptable, fiscale et sociale</a>
+    <a href="#comp-2">Piloter les relations avec les parties prenantes</a>
+    <a href="#comp-3">Évaluer l’activité de l’organisation</a>
+    <a href="#competences" class="all">Voir toutes les compétences</a>
+  </div>
+</nav>
+
+<header class="hero" id="accueil">
+  <div class="wrap">
+    <img src="photo.jpg" alt="Portrait de Mohamed-taha OUHAMMI EL ASMAI" width="200" height="250">
+    <div>
+      <p class="eyebrow">Portfolio · BUT GEA 2<sup>e</sup> année · IUT de Tarbes</p>
+      <h1>Mohamed-taha <span>OUHAMMI EL ASMAI</span></h1>
+      <p class="lead">Étudiant du parcours Gestion, comptabilité, finance, fiscalité (GC2F), je me destine à la finance d’entreprise et aux fusions-acquisitions.</p>
+      <ul class="facts">
+        <li><b>Parcours</b> GC2F</li>
+        <li><b>Langues</b> français, espagnol, arabe</li>
+        <li><b>Projet</b> école de commerce, finance</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-main" href="cv.pdf" download="CV_OUHAMMI_EL_ASMAI_Mohamed-taha.pdf">Télécharger mon CV (PDF)</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohamed-ouhammi/" target="_blank" rel="noopener">Mon profil LinkedIn</a>
+      </div>
+      <p class="print-only" style="margin-top:14px;font-size:10pt;color:#586374">Version en ligne : <span id="online-url">tinyurl.com/portfolio-mohamed-ouhammi</span><br>LinkedIn : linkedin.com/in/mohamed-ouhammi</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="bio">
+    <p class="kicker">Qui suis-je&nbsp;?</p>
+    <h2>Récit de vie</h2>
+    <div class="prose">
+      <p>Je suis né en 2007 en Espagne, dans une famille d’origine marocaine. En août 2015, à huit ans, je suis arrivé en France, dans la région toulousaine, où je vis depuis. Changer de pays, de langue et d’école à cet âge m’a appris très tôt à <strong>observer avant d’agir</strong> et à m’adapter vite. J’en garde un atout concret&nbsp;: je parle aujourd’hui français, espagnol et arabe marocain.</p>
+      <p>Au lycée, j’ai choisi un baccalauréat professionnel tourné vers la gestion. En parallèle, j’ai créé ma propre activité&nbsp;: la <strong>vente de cartes NFC d’avis Google aux commerçants toulousains</strong>. J’en ai porté seul toute la chaîne commerciale, de la prospection à la conclusion des ventes, puis au suivi des clients. Face à des gérants pressés, j’ai appris à capter l’attention en quelques secondes, à adapter mon argumentaire à chaque interlocuteur et à revenir après un premier refus. Plusieurs clients satisfaits m’ont ensuite recommandé à d’autres commerçants. C’est sur le terrain, bien plus qu’en cours, que j’ai appris la persévérance et la valeur d’une relation de confiance.</p>
+      <p>En entrant au BUT GEA, j’ai découvert la comptabilité, la fiscalité et la finance, qui sont devenues mes matières préférées. Mon stage en cabinet d’expertise comptable a confirmé cette attirance&nbsp;: derrière chaque commerce que j’avais démarché se trouvent des comptes, des choix de financement et une valeur. C’est ce qui m’a orienté vers la <strong>finance d’entreprise et les fusions-acquisitions</strong>, des métiers où l’on analyse une entreprise pour décider de son rachat, de sa cession ou de son rapprochement avec une autre.</p>
+      <p>J’ai choisi le parcours GC2F pour consolider cette base technique. Je prépare ensuite une poursuite d’études en école de commerce, avec une spécialisation en finance.</p>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <p class="kicker">Formation</p>
+    <h2>Parcours universitaire</h2>
+    <p class="intro">Du baccalauréat professionnel au parcours GC2F, chaque étape a précisé mon projet.</p>
+    <ol class="timeline">
+      <li>
+        <span class="when">2022 – 2025</span>
+        <h3>Baccalauréat professionnel AGOrA</h3>
+        <p class="where">Lycée Roland-Garros, Toulouse</p>
+        <p>Assistance à la gestion des organisations et de leurs activités. Plusieurs stages, dont une <strong>mobilité Erasmus+ de six semaines à Saragosse</strong> en terminale. Cette formation m’a donné tôt de bons réflexes professionnels.</p>
+      </li>
+      <li>
+        <span class="when">2025 – 2026</span>
+        <h3>BUT GEA, 1<sup>re</sup> année, validée</h3>
+        <p class="where">IUT de Tarbes</p>
+        <p>Fondamentaux de la comptabilité, de la fiscalité, de la finance, du droit, de l’économie et des mathématiques.</p>
+      </li>
+      <li>
+        <span class="when">Février – mars 2026</span>
+        <h3>Stage d’assistant comptable</h3>
+        <p class="where">Cabinet d’expertise comptable Francis Puech, Fonbeauzard</p>
+        <p>Trois semaines de participation aux travaux comptables des dossiers clients. Première immersion dans le quotidien d’un cabinet&nbsp;: rigueur des pièces, échéances fiscales, confidentialité.</p>
+      </li>
+      <li>
+        <span class="when">2026 – 2027</span>
+        <h3>BUT GEA, 2<sup>e</sup> année, parcours GC2F</h3>
+        <p class="where">IUT de Tarbes</p>
+        <p>Diagnostic financier et bilan fonctionnel, prévision du BFR, évaluation des projets d’investissement, fiscalité des personnes physiques et des bénéfices industriels et commerciaux, probabilités. Je suis <strong>chef de projet</strong> de notre projet tutoré (SAÉ 3.01 et 4.01), consacré à la gestion d’une épicerie.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="competences">
+    <p class="kicker">Programme national du BUT GEA</p>
+    <h2>Compétences et preuves</h2>
+    <p class="intro">Trois compétences du programme national, dont deux propres au parcours GC2F. Pour chacune&nbsp;: ce que j’ai fait, ce que j’en retiens et ce qu’il me reste à travailler.</p>
+
+    <article class="comp" id="comp-1">
+      <div class="comp-head">
+        <h3>Produire l’information comptable, fiscale et sociale de l’organisation</h3>
+        <span class="tag">Parcours GC2F</span>
+      </div>
+      <div class="grid3">
+        <div><h4>Ce que j’ai fait</h4><p>Stage de trois semaines en cabinet d’expertise comptable, sur des dossiers clients réels. Cours de comptabilité et de fiscalité en 1<sup>re</sup> année, fiscalité des personnes physiques et des BIC en 2<sup>e</sup> année.</p></div>
+        <div><h4>Ce que j’en retiens</h4><p>Une écriture comptable n’est pas un exercice abstrait&nbsp;: elle engage le client et le cabinet. J’ai compris pourquoi la rigueur sur chaque pièce justificative conditionne la fiabilité des comptes et des déclarations.</p></div>
+        <div><h4>Ma marge de progrès</h4><p>Gagner en autonomie et en rapidité sur un dossier complet, jusqu’aux travaux de fin d’exercice, que je n’ai encore pratiqués qu’en cours.</p></div>
+      </div>
+      <p class="trace"><b>Trace&nbsp;:</b> stage au cabinet Francis Puech (février-mars 2026). <b>Commentaire&nbsp;:</b> ce stage montre que je sais appliquer les règles comptables sur des dossiers réels, dans un cadre professionnel exigeant.</p>
+    </article>
+
+    <article class="comp" id="comp-2">
+      <div class="comp-head">
+        <h3>Piloter les relations avec les parties prenantes de l’organisation</h3>
+        <span class="tag">Tronc commun</span>
+      </div>
+      <div class="grid3">
+        <div><h4>Ce que j’ai fait</h4><p>Prospection, vente et suivi de commerçants pour mes cartes NFC, mes menus QR code et mes cartes de fidélité. Coordination de mon équipe de projet tutoré, composée d’étudiants de deux parcours, et échanges avec la commanditaire.</p></div>
+        <div><h4>Ce que j’en retiens</h4><p>Une relation se construit dans la durée&nbsp;: un client satisfait m’a recommandé à d’autres commerçants. En équipe, j’ai compris que fixer des rôles et des échéances clairs évite la plupart des tensions.</p></div>
+        <div><h4>Ma marge de progrès</h4><p>Mieux formaliser mes échanges&nbsp;: comptes rendus écrits, devis et cahier des charges systématiques plutôt qu’accords oraux.</p></div>
+      </div>
+      <p class="trace"><b>Trace&nbsp;:</b> clients obtenus par recommandation et rôle de chef de projet en SAÉ. <b>Commentaire&nbsp;:</b> ces deux situations montrent la même capacité, appliquée une fois à des clients et une fois à une équipe&nbsp;: comprendre les attentes de chacun et en tenir compte.</p>
+    </article>
+
+    <article class="comp" id="comp-3">
+      <div class="comp-head">
+        <h3>Évaluer l’activité de l’organisation</h3>
+        <span class="tag">Parcours GC2F · en construction</span>
+      </div>
+      <div class="grid3">
+        <div><h4>Ce que j’ai fait</h4><p>En 2<sup>e</sup> année&nbsp;: construction du bilan fonctionnel, diagnostic financier, prévision du BFR et évaluation des projets d’investissement.</p></div>
+        <div><h4>Ce que j’en retiens</h4><p>C’est la compétence la plus proche de mon projet. Évaluer une entreprise avant un rachat repose exactement sur ces outils&nbsp;: équilibre financier, besoin en fonds de roulement, rentabilité des investissements.</p></div>
+        <div><h4>Ma marge de progrès</h4><p>Je suis au début de cet apprentissage. Je dois encore relier les ratios entre eux pour formuler un vrai diagnostic, et non une simple liste de chiffres.</p></div>
+      </div>
+      <p class="trace"><b>Trace&nbsp;:</b> projet tutoré de gestion d’une épicerie (2026-2027). <b>Commentaire&nbsp;:</b> ce projet sera ma première occasion d’appliquer ces outils à une organisation réelle&nbsp;; j’en ferai le bilan dans ce portfolio en fin d’année.</p>
+    </article>
+  </section>
+
+  <section id="activites">
+    <p class="kicker">En dehors de l’IUT</p>
+    <h2>Activités extrascolaires</h2>
+    <p class="intro">Ce que j’ai entrepris par moi-même, et ce que chaque expérience m’a appris.</p>
+    <div class="acts">
+      <article>
+        <h3>Vente de cartes NFC d’avis Google</h3>
+        <p class="meta">Pendant le lycée, jusqu’au début de 2025 · Toulouse</p>
+        <p>Des cartes posées sur le comptoir&nbsp;: le client y approche son téléphone et laisse directement un avis Google. J’ai mené seul toute la chaîne commerciale&nbsp;: prospection quotidienne, démonstration, négociation, conclusion de la vente et suivi du client.</p>
+        <p class="lesson">J’ai appris à écouter le problème du commerçant avant de présenter mon produit, à rebondir après un refus et à faire de chaque client satisfait un prescripteur.</p>
+      </article>
+      <article>
+        <h3>Menus QR code et cartes de fidélité digitales</h3>
+        <p class="meta">Pour des restaurateurs toulousains</p>
+        <p>Conception, sous Canva, de menus accessibles par QR code que je peux modifier à distance, puis mise en place de cartes de fidélité au format numérique, à ajouter au portefeuille du téléphone.</p>
+        <p class="lesson">Traduire le besoin d’un client en outil concret m’a appris à cadrer une commande avant de la réaliser.</p>
+      </article>
+      <article>
+        <h3>Emplois d’été</h3>
+        <p class="meta">Étés 2025 et 2026 · La Poste, Caddenz, plateformes logistiques</p>
+        <p>Tri de colis de nuit, puis installation d’équipements de signalisation sur des chantiers routiers, avec des semaines de plus de 50 heures et des prises de poste dès 4 heures du matin.</p>
+        <p class="lesson">Ces emplois m’ont appris la fiabilité&nbsp;: sur un chantier, un retard ou une erreur met en danger toute l’équipe.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="soft-skills">
+    <p class="kicker">Savoir-être</p>
+    <h2>Soft skills</h2>
+    <p class="intro">Chaque qualité est rattachée à une situation vécue.</p>
+    <div class="skills">
+      <div class="skill"><h3>Persévérance</h3><p>Prospection quotidienne de commerçants, malgré les refus.</p></div>
+      <div class="skill"><h3>Sens relationnel</h3><p>Clients fidélisés, qui m’ont recommandé à d’autres commerçants.</p></div>
+      <div class="skill"><h3>Adaptabilité</h3><p>Arrivée en France à huit ans, trois langues, des missions très différentes.</p></div>
+      <div class="skill"><h3>Fiabilité</h3><p>Prises de poste dès 4 heures du matin sur des chantiers routiers.</p></div>
+      <div class="skill"><h3>Leadership</h3><p>Chef de projet d’une équipe de quatre étudiants en SAÉ.</p></div>
+      <div class="skill"><h3>Rigueur</h3><p>Travaux comptables sur des dossiers clients en cabinet.</p></div>
+    </div>
+    <div class="grow">
+      <h3>Ce que je dois encore développer</h3>
+      <ul>
+        <li><strong>L’aisance à l’oral.</strong> J’ai nettement progressé depuis la rentrée, mais je veux être plus à l’aise en présentation, un point décisif en finance.</li>
+        <li><strong>L’anglais.</strong> C’est ma principale lacune pour les métiers des fusions-acquisitions. J’ai commencé un apprentissage régulier et je vise une certification.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cv">
+    <p class="kicker">Me contacter</p>
+    <h2>CV et contact</h2>
+    <p class="intro">Mon CV est à jour au mois d’octobre 2026.</p>
+    <div class="contact">
+      <div class="cvbox">
+        <p>CV en une page, orienté vers la finance d’entreprise.</p>
+        <a class="btn btn-main no-print" href="cv.pdf" download="CV_OUHAMMI_EL_ASMAI_Mohamed-taha.pdf">Télécharger mon CV (PDF)</a>
+        <p class="print-only" style="margin:0">CV joint à ce dépôt et téléchargeable depuis la version en ligne du portfolio.</p>
+      </div>
+      <dl>
+        <dt>E-mail</dt><dd>mohamed.ouhammi6@gmail.com</dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mohamed-ouhammi/" target="_blank" rel="noopener">linkedin.com/in/mohamed-ouhammi</a></dd>
+        <dt>Formation</dt><dd>BUT GEA, parcours GC2F, IUT de Tarbes</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>Mohamed-taha OUHAMMI EL ASMAI · Portfolio BUT GEA 2<sup>e</sup> année · octobre 2026</footer>
+</main>
+
+<script>
+(function () {
+  var btn = document.getElementById("dd-btn"), panel = document.getElementById("dd-comp"), nav = btn.closest("nav");
+  function place() {
+    var b = btn.getBoundingClientRect(), n = nav.getBoundingClientRect();
+    var left = b.left - n.left - 14, max = n.width - panel.offsetWidth - 12;
+    panel.style.left = Math.max(12, Math.min(left, max)) + "px";
+  }
+  function open(v) { btn.setAttribute("aria-expanded", v ? "true" : "false"); panel.hidden = !v; if (v) place(); }
+  btn.addEventListener("click", function (e) { e.stopPropagation(); open(panel.hidden); });
+  panel.addEventListener("click", function (e) { if (e.target.closest("a")) open(false); });
+  document.addEventListener("click", function (e) { if (!panel.hidden && !panel.contains(e.target)) open(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) { open(false); btn.focus(); } });
+  nav.querySelector(".wrap").addEventListener("scroll", function () { if (!panel.hidden) place(); });
+  window.addEventListener("resize", function () { if (!panel.hidden) place(); });
+})();
+</script>
+</body>
+</html>
